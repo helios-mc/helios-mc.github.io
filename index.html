@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ru" data-showcase-theme="observatory">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helios — лаунчер Minecraft: Java Edition</title>
+  <meta name="description" content="Helios — лаунчер Minecraft: Java Edition для Windows. Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, скины, миры и разбор вылетов.">
+  <meta name="theme-color" content="#08080a">
+  <meta property="og:title" content="Helios — лаунчер Minecraft: Java Edition">
+  <meta property="og:description" content="Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, скины, миры и разбор вылетов.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/screenshots/launch-observatory.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/32x32.png">
+  <link rel="apple-touch-icon" href="./assets/icons/128x128.png">
+  <link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Helios — наверх">
+        <span class="brand-word">Helios</span>
+      </a>
+      <nav class="header-nav" aria-label="Разделы сайта">
+        <a href="#preview">Скриншоты</a>
+        <a href="#features">Возможности</a>
+        <a href="#styles">Стили</a>
+        <a href="#compare">Сравнение</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>Скачать</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <h1 class="hero-title">Лаунчер Minecraft для Windows</h1>
+          <p class="hero-lead">
+            Запускает Vanilla, Fabric, Quilt, Forge и NeoForge от 1.7.10 до 26.x. Моды с Modrinth, скины, миры и разбор вылетов собраны в одном окне.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>
+              <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
+              <span>Скачать</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#preview">Скриншоты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Showcase -->
+    <section class="section showcase-section" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Как выглядит внутри</h2>
+            <p class="section-sub">Скриншоты из приложения.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Экраны Helios" id="shot-tabs">
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-shot="launch-observatory">Играть</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="mods">SolsticeMods</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="instances-worlds">Миры и копии</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="skins">Скины</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="crash-autofix">Вылеты</button>
+          </div>
+        </div>
+
+        <figure class="window-frame" id="showcase-frame">
+          <img
+            id="showcase-img"
+            src="./assets/screenshots/launch-observatory.png"
+            alt="Экран запуска Helios"
+            width="1420"
+            height="900"
+            decoding="async"
+          >
+          <figcaption class="window-caption" id="showcase-caption">
+            Экран запуска с боковым меню, активной сборкой и подборкой модов под её версию.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head section-head-col">
+          <h2>Возможности</h2>
+          <p class="section-sub">Что есть в Helios.</p>
+        </div>
+
+        <div class="diff-list">
+          <article class="diff-row">
+            <div class="diff-copy">
+              <h3>Установка недостающего мода из окна вылета</h3>
+              <p>
+                Если игра закрылась с ошибкой, Helios читает свежий лог и пишет по-русски, чего именно не хватило. Когда это знакомая зависимость, прямо в окне появляется кнопка <strong>«Исправить автоматически»</strong>.
+              </p>
+              <p class="diff-detail">
+                Определяет MixinBooter, Fabric API, Cloth Config, Architectury API, GeckoLib, Curios, Fabric Language Kotlin, нехватку памяти и неподходящую версию Java. При установке любого мода нужные зависимости ставятся вместе с ним.
+              </p>
+            </div>
+            <div class="diff-media">
+              <img src="./assets/screenshots/crash-autofix.png" alt="Окно разбора вылета с кнопкой Исправить автоматически" width="1420" height="900" loading="lazy">
+            </div>
+          </article>
+
+          <article class="diff-row diff-row-reverse">
+            <div class="diff-copy">
+              <h3>Скины в одиночной игре</h3>
+              <p>
+                В Prism и Modrinth App для локального скина нужно ставить OfflineSkins и раскладывать файлы вручную. В Helios скин выбирается в каталоге Crafty или MineSkin, либо загружается свой PNG.
+              </p>
+              <p class="diff-detail">
+                Если в сборке уже стоит CustomSkinLoader или OfflineSkins, файл копируется туда. Если нет — Helios собирает ресурспак <code>HeliosSkin.zip</code> под версию игры от 1.12.2 до 26.x. Для каждой сборки можно задать отдельный скин.
+              </p>
+            </div>
+            <div class="diff-media">
+              <img src="./assets/screenshots/skins.png" alt="Каталог скинов Helios с поиском и тегами" width="1420" height="900" loading="lazy">
+            </div>
+          </article>
+
+          <article class="diff-row">
+            <div class="diff-copy">
+              <h3>Миры, копии и скриншоты</h3>
+              <p>
+                В карточке сборки есть список миров с режимом, версией, размером и сидом, который копируется по клику. На 1.20+ можно запускать игру сразу в выбранный мир.
+              </p>
+              <p class="diff-detail">
+                Перед обновлением всех модов сохраняются старые <code>.jar</code> для отката и копии миров. Скриншоты из игры открываются сеткой, увеличиваются и копируются в буфер обмена Windows.
+              </p>
+            </div>
+            <div class="diff-media">
+              <img src="./assets/screenshots/instances-worlds.png" alt="Вкладка Миры и копии в Инстансах Helios" width="1420" height="900" loading="lazy">
+            </div>
+          </article>
+        </div>
+
+        <div class="compact-facts">
+          <div class="fact-item">
+            <h4>Старый Forge</h4>
+            <p>Перед запуском установщика Forge 1.12.2 библиотеки заранее скачиваются через современный TLS с проверкой SHA-1, чтобы старая Java 8 не падала по таймауту.</p>
+          </div>
+          <div class="fact-item">
+            <h4>Избранные серверы</h4>
+            <p>На главном экране видно, работает ли сервер, сколько там игроков и какой пинг. Подключение — одной кнопкой.</p>
+          </div>
+          <div class="fact-item">
+            <h4>Наборы модов и .mrpack</h4>
+            <p>При создании сборки можно отметить «Больше FPS», «Шейдеры» и «Игра с друзьями» (e4mc). Готовую сборку можно экспортировать и импортировать файлом <code>.mrpack</code>.</p>
+          </div>
+          <div class="fact-item">
+            <h4>Обновления в приложении</h4>
+            <p>Кнопка с версией в шапке проверяет новые релизы, показывает список изменений, скачивает установщик с проверкой SHA-256 и запускает обновление.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Styles -->
+    <section class="section styles-section" id="styles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Три стиля интерфейса</h2>
+            <p class="section-sub">Меняются шрифты, текстуры, форма кнопок и оформление экрана запуска.</p>
+          </div>
+          <div class="tabs style-tabs" role="tablist" aria-label="Стили интерфейса Helios" id="theme-tabs">
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-theme-pick="observatory">Обсерватория</button>
+            <button type="button" class="tab tab-mc" role="tab" aria-selected="false" data-theme-pick="minecraft">Minecraft</button>
+            <button type="button" class="tab tab-ny" role="tab" aria-selected="false" data-theme-pick="newyear">Новый год</button>
+          </div>
+        </div>
+
+        <figure class="style-stage" id="style-stage">
+          <img
+            id="style-img"
+            src="./assets/screenshots/launch-observatory.png"
+            alt="Стиль Обсерватория в Helios"
+            width="1420"
+            height="900"
+            loading="lazy"
+          >
+          <figcaption class="style-caption" id="style-caption">
+            <strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, ANSI-чёрная дыра и скруглённые панели.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head section-head-col">
+          <h2>Сравнение</h2>
+          <p class="section-sub">Чем отличается от Modrinth App и Prism Launcher.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th class="col-helios">Helios</th>
+                <th>Modrinth App</th>
+                <th>Prism Launcher</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Установщик Windows</td>
+                <td class="col-helios"><strong>3.16 МБ</strong></td>
+                <td>Компактный (Tauri)</td>
+                <td>~20–40 МБ (Qt)</td>
+              </tr>
+              <tr>
+                <td>Реклама в интерфейсе</td>
+                <td class="col-helios"><span class="yes">Нет</span></td>
+                <td>Баннер в сайдбаре (отключается в Modrinth+)</td>
+                <td><span class="yes">Нет</span></td>
+              </tr>
+              <tr>
+                <td>Разбор вылетов на русском + автоустановка мода</td>
+                <td class="col-helios"><span class="yes">Есть</span></td>
+                <td>Нет</td>
+                <td>Нет</td>
+              </tr>
+              <tr>
+                <td>Локальный скин в одиночной игре</td>
+                <td class="col-helios"><span class="yes">Подключается сам</span></td>
+                <td>Вручную через мод</td>
+                <td>Вручную через мод</td>
+              </tr>
+              <tr>
+                <td>Предзагрузка библиотек Forge 1.12.2</td>
+                <td class="col-helios"><span class="yes">Есть</span></td>
+                <td>Зависит от инсталлера</td>
+                <td>Через стандартный загрузчик</td>
+              </tr>
+              <tr>
+                <td>Источники модов</td>
+                <td class="col-helios">Modrinth</td>
+                <td>Modrinth</td>
+                <td><strong>Modrinth, CurseForge, FTB, Technic</strong></td>
+              </tr>
+              <tr>
+                <td>Песочница модов (sandboxing)</td>
+                <td class="col-helios">Изоляция папок сборок</td>
+                <td><strong>Есть опционально</strong></td>
+                <td>Изоляция папок сборок</td>
+              </tr>
+              <tr>
+                <td>Исходный код</td>
+                <td class="col-helios"><span class="yes">Открытый (GPL-3.0)</span></td>
+                <td>Открытый (GPL-3.0)</td>
+                <td>Открытый (GPL-3.0)</td>
+              </tr>
+              <tr>
+                <td>Платформы</td>
+                <td class="col-helios">Windows x64</td>
+                <td>Windows, macOS, Linux</td>
+                <td>Windows, macOS, Linux</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-main">
+            <div class="dl-kicker">Релиз <span data-release-tag>v1.0.0</span></div>
+            <h2>Скачать для Windows</h2>
+            <p class="dl-sub">
+              Один установщик, без фоновых служб и телеметрии. Для игры на онлайн-серверах нужен вход через Microsoft и лицензия Minecraft: Java Edition.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>
+                <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
+                <span data-download-label>Скачать Helios_1.0.0_x64-setup.exe</span>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">Все релизы</a>
+              <a class="btn-subtle" href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">Открытый код</a>
+              <a class="btn-subtle" href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </div>
+
+          <div class="download-specs">
+            <div class="spec-item">
+              <span class="spec-k">Система</span>
+              <span class="spec-v">Windows 10 / 11 (x64)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-k">Размер файла</span>
+              <span class="spec-v" data-release-size-full>3.16 МБ</span>
+            </div>
+            <div class="spec-item spec-hash">
+              <span class="spec-k">SHA-256</span>
+              <div class="hash-row">
+                <code id="release-sha256">7d9be96afd5e718484468475ed72218d78eddae43b2b8c84d9400adfacbde0cd</code>
+                <button type="button" class="copy-btn" id="copy-sha" aria-label="Скопировать SHA-256">Копировать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">Helios</span>
+        <p class="footer-note">Неофициальный лаунчер Minecraft: Java Edition. Не связан с Mojang Studios, Microsoft, Modrinth, Fabric, Quilt, Forge или NeoForge.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#preview">Скриншоты</a>
+        <a href="#features">Возможности</a>
+        <a href="#compare">Сравнение</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">Исходный код</a>
+        <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">Релизы</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

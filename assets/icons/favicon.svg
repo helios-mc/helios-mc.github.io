@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <mask id="cube-cuts">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <line x1="512" y1="512" x2="231" y2="350" stroke="#000" stroke-width="28"/>
+      <line x1="512" y1="512" x2="793" y2="350" stroke="#000" stroke-width="28"/>
+      <line x1="512" y1="512" x2="512" y2="836" stroke="#000" stroke-width="28"/>
+      <circle cx="512" cy="512" r="118" fill="#000"/>
+    </mask>
+  </defs>
+  
+  <rect x="24" y="24" width="976" height="976" rx="224" fill="#0a0a0c"/>
+  <rect x="26" y="26" width="972" height="972" rx="222" fill="none" stroke="rgba(244,242,236,0.08)" stroke-width="4"/>
+
+  <g mask="url(#cube-cuts)">
+    <polygon points="512,188 793,350 512,512 231,350" fill="#f4f2ec"/>
+    <polygon points="231,350 512,512 512,836 231,674" fill="#f4f2ec"/>
+    <polygon points="793,350 793,674 512,836 512,512" fill="#9c9992"/>
+  </g>
+</svg>
