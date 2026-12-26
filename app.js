@@ -2,12 +2,12 @@
 
 const RELEASES_API = 'https://api.github.com/repos/mikkya2123-ship-it/Helios-Releases/releases/latest';
 const DEFAULT_RELEASE = {
-  version: '1.0.0',
-  tag: 'v1.0.0',
-  assetName: 'Helios_1.0.0_x64-setup.exe',
-  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe',
-  sizeBytes: 3309594,
-  sha256: '7d9be96afd5e718484468475ed72218d78eddae43b2b8c84d9400adfacbde0cd',
+  version: '1.0.5',
+  tag: 'v1.0.5',
+  assetName: 'Helios_1.0.5_x64-setup.exe',
+  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.5/Helios_1.0.5_x64-setup.exe',
+  sizeBytes: 3690889,
+  sha256: 'e459eadf3c09ed239e8dc017d667974a573b4ea7fe8ea2a3f7502a5f67884126',
 };
 
 const SHOTS = {
@@ -42,17 +42,17 @@ const THEME_SHOTS = {
   observatory: {
     src: './assets/screenshots/launch-observatory.png',
     alt: 'Стиль Обсерватория в Helios',
-    caption: '<strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, ANSI-чёрная дыра и скруглённые панели.',
+    caption: '<strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, скруглённые панели и живой WebGL-шейдер чёрной дыры (в настройках можно вернуть ANSI-арт).',
   },
   minecraft: {
     src: './assets/screenshots/launch-minecraft.png',
     alt: 'Стиль Minecraft в Helios',
-    caption: '<strong>Minecraft:</strong> квадратные рамки, текстуры земли и камня, шрифт Monocraft.',
+    caption: '<strong>Minecraft:</strong> квадратные рамки, текстуры земли и камня, шрифт Monocraft и вращающийся 3D-остров с водопадом и светлячками (в 1.0.5, можно выключить).',
   },
   newyear: {
     src: './assets/screenshots/launch-newyear.png',
     alt: 'Стиль Новый год в Helios',
-    caption: '<strong>Новый год:</strong> зимний фон, белая ANSI-ёлка с огоньками и гирлянда под шапкой.',
+    caption: '<strong>Новый год:</strong> зимний фон, гирлянда под шапкой и WebGL-шейдер северного сияния (в 1.0.5, в настройках можно вернуть ANSI-ёлку).',
   },
 };
 
@@ -130,7 +130,7 @@ async function syncLatestRelease() {
       sha256: digest,
     });
   } catch {
-    // Keep static v1.0.0 fallback silently when offline or rate-limited.
+    // Keep static v1.0.5 fallback silently when offline or rate-limited.
   }
 }
 

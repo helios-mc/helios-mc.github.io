@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Helios — лаунчер Minecraft: Java Edition</title>
-  <meta name="description" content="Helios — лаунчер Minecraft: Java Edition для Windows. Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, скины, миры и разбор вылетов.">
+  <meta name="description" content="Helios — лаунчер Minecraft: Java Edition для Windows. Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, серверы с проверкой модов, скины, миры, RU/EN и живые WebGL-темы.">
   <meta name="theme-color" content="#08080a">
   <meta property="og:title" content="Helios — лаунчер Minecraft: Java Edition">
-  <meta property="og:description" content="Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, скины, миры и разбор вылетов.">
+  <meta property="og:description" content="Vanilla, Fabric, Quilt, Forge и NeoForge, моды с Modrinth, серверы, проверка совместимости, скины, миры, разбор вылетов и интерфейс RU/EN.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="./assets/screenshots/launch-observatory.png">
   <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
@@ -30,7 +30,7 @@
         <a href="#compare">Сравнение</a>
       </nav>
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>Скачать</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.5/Helios_1.0.5_x64-setup.exe" data-download-link>Скачать</a>
       </div>
     </div>
   </header>
@@ -45,7 +45,7 @@
             Запускает Vanilla, Fabric, Quilt, Forge и NeoForge от 1.7.10 до 26.x. Моды с Modrinth, скины, миры и разбор вылетов собраны в одном окне.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>
+            <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.5/Helios_1.0.5_x64-setup.exe" data-download-link>
               <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
               <span>Скачать</span>
             </a>
@@ -145,20 +145,28 @@
 
         <div class="compact-facts">
           <div class="fact-item">
-            <h4>Старый Forge</h4>
-            <p>Перед запуском установщика Forge 1.12.2 библиотеки заранее скачиваются через современный TLS с проверкой SHA-1, чтобы старая Java 8 не падала по таймауту.</p>
+            <h4>Серверы и проверка модов</h4>
+            <p>Aternos, exaroton, Pterodactyl, SFTP/папка и локальные серверы с живым пингом, консолью и сверкой модов до входа. Несоответствия исправляются одной кнопкой.</p>
           </div>
           <div class="fact-item">
-            <h4>Избранные серверы</h4>
-            <p>На главном экране видно, работает ли сервер, сколько там игроков и какой пинг. Подключение — одной кнопкой.</p>
+            <h4>Очистка и вкладка модов</h4>
+            <p>Находит битые архивы, дубликаты, чужие загрузчики и лишние библиотеки, перенося их в <code>.helios/disabled_mods</code> с откатом. В каждом инстансе есть отдельная вкладка «Моды».</p>
+          </div>
+          <div class="fact-item">
+            <h4>Ускоренная загрузка</h4>
+            <p>Единая очередь скачивания клиента, библиотек, ресурсов и Java, параллельное обновление модов, HTTP/2 и кэш проверенных файлов для быстрых повторных запусков.</p>
+          </div>
+          <div class="fact-item">
+            <h4>Старый Forge</h4>
+            <p>Перед запуском установщика Forge 1.12.2 библиотеки заранее скачиваются через современный TLS с проверкой SHA-1, чтобы старая Java 8 не падала по таймауту.</p>
           </div>
           <div class="fact-item">
             <h4>Наборы модов и .mrpack</h4>
             <p>При создании сборки можно отметить «Больше FPS», «Шейдеры» и «Игра с друзьями» (e4mc). Готовую сборку можно экспортировать и импортировать файлом <code>.mrpack</code>.</p>
           </div>
           <div class="fact-item">
-            <h4>Обновления в приложении</h4>
-            <p>Кнопка с версией в шапке проверяет новые релизы, показывает список изменений, скачивает установщик с проверкой SHA-256 и запускает обновление.</p>
+            <h4>Обновления и язык</h4>
+            <p>Интерфейс на русском и английском (переключение в настройках). Кнопка с версией в шапке проверяет релизы, сверяет SHA-256 и запускает обновление.</p>
           </div>
         </div>
       </div>
@@ -189,7 +197,7 @@
             loading="lazy"
           >
           <figcaption class="style-caption" id="style-caption">
-            <strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, ANSI-чёрная дыра и скруглённые панели.
+            <strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, скруглённые панели и живой WebGL-шейдер чёрной дыры (в настройках можно вернуть ANSI-арт).
           </figcaption>
         </figure>
       </div>
@@ -216,7 +224,7 @@
             <tbody>
               <tr>
                 <td>Установщик Windows</td>
-                <td class="col-helios"><strong>3.16 МБ</strong></td>
+                <td class="col-helios"><strong data-release-size-full>3.52 МБ</strong></td>
                 <td>Компактный (Tauri)</td>
                 <td>~20–40 МБ (Qt)</td>
               </tr>
@@ -279,15 +287,15 @@
       <div class="container">
         <div class="download-card">
           <div class="download-main">
-            <div class="dl-kicker">Релиз <span data-release-tag>v1.0.0</span></div>
+            <div class="dl-kicker">Релиз <span data-release-tag>v1.0.5</span></div>
             <h2>Скачать для Windows</h2>
             <p class="dl-sub">
-              Один установщик, без фоновых служб и телеметрии. Для игры на онлайн-серверах нужен вход через Microsoft и лицензия Minecraft: Java Edition.
+              Один установщик, без фоновых служб. Обезличенные отчёты об ошибках (без ника, UUID, токенов, IP, адресов серверов и имени пользователя Windows) можно посмотреть и отключить в настройках. Локальный профиль работает с серверами без лицензии (<code>online-mode=false</code>), для лицензионных серверов нужен вход через Microsoft и Minecraft: Java Edition.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.0/Helios_1.0.0_x64-setup.exe" data-download-link>
+              <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.5/Helios_1.0.5_x64-setup.exe" data-download-link>
                 <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
-                <span data-download-label>Скачать Helios_1.0.0_x64-setup.exe</span>
+                <span data-download-label>Скачать Helios_1.0.5_x64-setup.exe</span>
               </a>
               <a class="btn btn-ghost btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">Все релизы</a>
               <a class="btn-subtle" href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">Открытый код</a>
@@ -302,12 +310,12 @@
             </div>
             <div class="spec-item">
               <span class="spec-k">Размер файла</span>
-              <span class="spec-v" data-release-size-full>3.16 МБ</span>
+              <span class="spec-v" data-release-size-full>3.52 МБ</span>
             </div>
             <div class="spec-item spec-hash">
               <span class="spec-k">SHA-256</span>
               <div class="hash-row">
-                <code id="release-sha256">7d9be96afd5e718484468475ed72218d78eddae43b2b8c84d9400adfacbde0cd</code>
+                <code id="release-sha256">e459eadf3c09ed239e8dc017d667974a573b4ea7fe8ea2a3f7502a5f67884126</code>
                 <button type="button" class="copy-btn" id="copy-sha" aria-label="Скопировать SHA-256">Копировать</button>
               </div>
             </div>
