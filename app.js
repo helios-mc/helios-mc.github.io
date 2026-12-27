@@ -2,12 +2,12 @@
 
 const RELEASES_API = 'https://api.github.com/repos/mikkya2123-ship-it/Helios-Releases/releases/latest';
 const DEFAULT_RELEASE = {
-  version: '1.0.5',
-  tag: 'v1.0.5',
-  assetName: 'Helios_1.0.5_x64-setup.exe',
-  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.5/Helios_1.0.5_x64-setup.exe',
-  sizeBytes: 3690889,
-  sha256: 'e459eadf3c09ed239e8dc017d667974a573b4ea7fe8ea2a3f7502a5f67884126',
+  version: '1.0.6',
+  tag: 'v1.0.6',
+  assetName: 'Helios_1.0.6_x64-setup.exe',
+  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.6/Helios_1.0.6_x64-setup.exe',
+  sizeBytes: 3728862,
+  sha256: 'ed6d1b4df903e3eba289d032e94299d0b50124a756852472add88bc40c3038fc',
 };
 
 const SHOTS = {
@@ -19,7 +19,7 @@ const SHOTS = {
   mods: {
     src: './assets/screenshots/mods.png',
     alt: 'Каталог SolsticeMods в Helios',
-    caption: 'Поиск по Modrinth под версию и загрузчик выбранной сборки. В установленных есть обновление всех модов и откаты.',
+    caption: 'Единый поиск по Modrinth и CurseForge (с ключом API из console.curseforge.com) под версию и загрузчик выбранной сборки. В установленных есть обновление всех модов и откаты.',
   },
   'instances-worlds': {
     src: './assets/screenshots/instances-worlds.png',
@@ -130,7 +130,7 @@ async function syncLatestRelease() {
       sha256: digest,
     });
   } catch {
-    // Keep static v1.0.5 fallback silently when offline or rate-limited.
+    // Keep static v1.0.6 fallback silently when offline or rate-limited.
   }
 }
 
