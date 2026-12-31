@@ -17,20 +17,31 @@
   <link rel="preload" href="./assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
+<body data-title-key="home.title">
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Helios — наверх">
         <span class="brand-word">Helios</span>
       </a>
       <nav class="header-nav" aria-label="Разделы сайта">
-        <a href="#preview">Скриншоты</a>
-        <a href="#features">Возможности</a>
-        <a href="#styles">Стили</a>
-        <a href="#compare">Сравнение</a>
+        <a href="#preview" data-i18n="nav.screenshots">Скриншоты</a>
+        <a href="#features" data-i18n="nav.features">Возможности</a>
+        <a href="#styles" data-i18n="nav.styles">Стили</a>
+        <a href="#compare" data-i18n="nav.compare">Сравнение</a>
       </nav>
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.6/Helios_1.0.6_x64-setup.exe" data-download-link>Скачать</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="ru" aria-pressed="true">
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-ru" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-ru" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-ru"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-ru)"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z" fill="#f3f4f6"/><path d="M1.8 9.0 C7.5 11.9 18 5.5 26.2 8.7 V13.3 C18 10.1 7.5 16.5 1.8 13.6 Z" fill="#0044b8"/><path d="M1.8 13.6 C7.5 16.5 18 10.1 26.2 13.3 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z" fill="#d4261f"/><rect width="28" height="22" fill="url(#fg-ru)"/><rect width="28" height="22" fill="url(#fv-ru)"/></g></svg>
+            <span>RU</span>
+          </button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">
+            <span>EN</span>
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-us" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-us" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-us"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-us)"><rect width="28" height="22" fill="#f3f4f6"/><g fill="#cf222e"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V5.65 C18 2.45 7.5 8.85 1.8 5.95 Z"/><path d="M1.8 7.45 C7.5 10.35 18 3.95 26.2 7.15 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z"/><path d="M1.8 10.5 C7.5 13.4 18 7.0 26.2 10.2 V11.75 C18 8.55 7.5 14.95 1.8 12.05 Z"/><path d="M1.8 13.55 C7.5 16.45 18 10.05 26.2 13.25 V14.8 C18 11.6 7.5 18.0 1.8 15.1 Z"/><path d="M1.8 16.65 C7.5 19.55 18 13.15 26.2 16.35 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></g><path d="M1.8 4.4 C6.2 6.6 10.6 4.8 13.4 3.7 V11.3 C10.6 12.4 6.2 14.2 1.8 12.05 Z" fill="#183a80"/><g fill="#f5f6f7"><circle cx="3.8" cy="6.6" r=".58"/><circle cx="6.2" cy="7.0" r=".58"/><circle cx="8.6" cy="6.7" r=".58"/><circle cx="11.0" cy="6.0" r=".58"/><circle cx="5.0" cy="8.7" r=".58"/><circle cx="7.4" cy="8.8" r=".58"/><circle cx="9.8" cy="8.2" r=".58"/><circle cx="3.8" cy="10.4" r=".58"/><circle cx="6.2" cy="10.8" r=".58"/><circle cx="8.6" cy="10.5" r=".58"/><circle cx="11.0" cy="9.8" r=".58"/></g><rect width="28" height="22" fill="url(#fg-us)"/><rect width="28" height="22" fill="url(#fv-us)"/></g></svg>
+          </button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.6/Helios_1.0.6_x64-setup.exe" data-download-link data-i18n="nav.download">Скачать</a>
       </div>
     </div>
   </header>
@@ -40,16 +51,16 @@
     <section class="hero">
       <div class="container">
         <div class="hero-copy">
-          <h1 class="hero-title">Лаунчер Minecraft для Windows</h1>
-          <p class="hero-lead">
+          <h1 class="hero-title" data-i18n="home.hero.title">Лаунчер Minecraft для Windows</h1>
+          <p class="hero-lead" data-i18n="home.hero.lead">
             Запускает Vanilla, Fabric, Quilt, Forge и NeoForge от 1.7.10 до 26.x. Моды с Modrinth и CurseForge, скины, миры и разбор вылетов собраны в одном окне.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.6/Helios_1.0.6_x64-setup.exe" data-download-link>
               <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
-              <span>Скачать</span>
+              <span data-i18n="home.hero.cta">Скачать</span>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#preview">Скриншоты</a>
+            <a class="btn btn-ghost btn-lg" href="#preview" data-i18n="home.hero.shots">Скриншоты</a>
           </div>
         </div>
       </div>
@@ -60,15 +71,15 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Как выглядит внутри</h2>
-            <p class="section-sub">Скриншоты из приложения.</p>
+            <h2 data-i18n="home.shots.h2">Как выглядит внутри</h2>
+            <p class="section-sub" data-i18n="home.shots.sub">Скриншоты из приложения.</p>
           </div>
           <div class="tabs" role="tablist" aria-label="Экраны Helios" id="shot-tabs">
-            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-shot="launch-observatory">Играть</button>
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-shot="launch-observatory" data-i18n="home.shots.tab.play">Играть</button>
             <button type="button" class="tab" role="tab" aria-selected="false" data-shot="mods">SolsticeMods</button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="instances-worlds">Миры и копии</button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="skins">Скины</button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="crash-autofix">Вылеты</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="instances-worlds" data-i18n="home.shots.tab.worlds">Миры и копии</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="skins" data-i18n="home.shots.tab.skins">Скины</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-shot="crash-autofix" data-i18n="home.shots.tab.crashes">Вылеты</button>
           </div>
         </div>
 
@@ -81,7 +92,7 @@
             height="900"
             decoding="async"
           >
-          <figcaption class="window-caption" id="showcase-caption">
+          <figcaption class="window-caption" id="showcase-caption" data-i18n="home.shots.caption">
             Экран запуска с боковым меню, активной сборкой и подборкой модов под её версию.
           </figcaption>
         </figure>
@@ -92,18 +103,18 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-head section-head-col">
-          <h2>Возможности</h2>
-          <p class="section-sub">Что есть в Helios.</p>
+          <h2 data-i18n="home.feat.h2">Возможности</h2>
+          <p class="section-sub" data-i18n="home.feat.sub">Что есть в Helios.</p>
         </div>
 
         <div class="diff-list">
           <article class="diff-row">
             <div class="diff-copy">
-              <h3>Установка недостающего мода из окна вылета</h3>
-              <p>
+              <h3 data-i18n="home.feat.1.h3">Установка недостающего мода из окна вылета</h3>
+              <p data-i18n-html="home.feat.1.p1">
                 Если игра закрылась с ошибкой, Helios читает свежий лог и пишет по-русски, чего именно не хватило. Когда это знакомая зависимость, прямо в окне появляется кнопка <strong>«Исправить автоматически»</strong>.
               </p>
-              <p class="diff-detail">
+              <p class="diff-detail" data-i18n="home.feat.1.p2">
                 Определяет MixinBooter, Fabric API, Cloth Config, Architectury API, GeckoLib, Curios, Fabric Language Kotlin, нехватку памяти и неподходящую версию Java. При установке любого мода нужные зависимости ставятся вместе с ним.
               </p>
             </div>
@@ -114,11 +125,11 @@
 
           <article class="diff-row diff-row-reverse">
             <div class="diff-copy">
-              <h3>Скины в одиночной игре</h3>
-              <p>
+              <h3 data-i18n="home.feat.2.h3">Скины в одиночной игре</h3>
+              <p data-i18n="home.feat.2.p1">
                 В Prism и Modrinth App для локального скина нужно ставить OfflineSkins и раскладывать файлы вручную. В Helios скин выбирается в каталоге Crafty или MineSkin, либо загружается свой PNG.
               </p>
-              <p class="diff-detail">
+              <p class="diff-detail" data-i18n-html="home.feat.2.p2">
                 Если в сборке уже стоит CustomSkinLoader или OfflineSkins, файл копируется туда. Если нет — Helios собирает ресурспак <code>HeliosSkin.zip</code> под версию игры от 1.12.2 до 26.x. Для каждой сборки можно задать отдельный скин.
               </p>
             </div>
@@ -129,11 +140,11 @@
 
           <article class="diff-row">
             <div class="diff-copy">
-              <h3>Миры, копии и скриншоты</h3>
-              <p>
+              <h3 data-i18n="home.feat.3.h3">Миры, копии и скриншоты</h3>
+              <p data-i18n="home.feat.3.p1">
                 В карточке сборки есть список миров с режимом, версией, размером и сидом, который копируется по клику. На 1.20+ можно запускать игру сразу в выбранный мир.
               </p>
-              <p class="diff-detail">
+              <p class="diff-detail" data-i18n-html="home.feat.3.p2">
                 Перед обновлением всех модов сохраняются старые <code>.jar</code> для отката и копии миров. Скриншоты из игры открываются сеткой, увеличиваются и копируются в буфер обмена Windows.
               </p>
             </div>
@@ -145,28 +156,28 @@
 
         <div class="compact-facts">
           <div class="fact-item">
-            <h4>Серверы и проверка модов</h4>
-            <p>Aternos, exaroton, Pterodactyl, SFTP/папка и локальные серверы с живым пингом, консолью и сверкой модов до входа. Несоответствия исправляются одной кнопкой.</p>
+            <h4 data-i18n="home.fact.1.h4">Серверы и проверка модов</h4>
+            <p data-i18n="home.fact.1.p">Aternos, exaroton, Pterodactyl, SFTP/папка и локальные серверы с живым пингом, консолью и сверкой модов до входа. Несоответствия исправляются одной кнопкой.</p>
           </div>
           <div class="fact-item">
-            <h4>Очистка и вкладка модов</h4>
-            <p>Находит битые архивы, дубликаты, чужие загрузчики и лишние библиотеки, перенося их в <code>.helios/disabled_mods</code> с откатом. В каждом инстансе есть отдельная вкладка «Моды».</p>
+            <h4 data-i18n="home.fact.2.h4">Очистка и вкладка модов</h4>
+            <p data-i18n-html="home.fact.2.p">Находит битые архивы, дубликаты, чужие загрузчики и лишние библиотеки, перенося их в <code>.helios/disabled_mods</code> с откатом. В каждом инстансе есть отдельная вкладка «Моды».</p>
           </div>
           <div class="fact-item">
-            <h4>Ускоренная загрузка</h4>
-            <p>Единая очередь скачивания клиента, библиотек, ресурсов и Java, параллельное обновление модов, HTTP/2 и кэш проверенных файлов для быстрых повторных запусков.</p>
+            <h4 data-i18n="home.fact.3.h4">Ускоренная загрузка</h4>
+            <p data-i18n="home.fact.3.p">Единая очередь скачивания клиента, библиотек, ресурсов и Java, параллельное обновление модов, HTTP/2 и кэш проверенных файлов для быстрых повторных запусков.</p>
           </div>
           <div class="fact-item">
-            <h4>Старый Forge</h4>
-            <p>Перед запуском установщика Forge 1.12.2 библиотеки заранее скачиваются через современный TLS с проверкой SHA-1, чтобы старая Java 8 не падала по таймауту.</p>
+            <h4 data-i18n="home.fact.4.h4">Старый Forge</h4>
+            <p data-i18n="home.fact.4.p">Перед запуском установщика Forge 1.12.2 библиотеки заранее скачиваются через современный TLS с проверкой SHA-1, чтобы старая Java 8 не падала по таймауту.</p>
           </div>
           <div class="fact-item">
-            <h4>Наборы модов и .mrpack</h4>
-            <p>При создании сборки можно отметить «Больше FPS», «Шейдеры» и «Игра с друзьями» (e4mc). Готовую сборку можно экспортировать и импортировать файлом <code>.mrpack</code>.</p>
+            <h4 data-i18n="home.fact.5.h4">Наборы модов и .mrpack</h4>
+            <p data-i18n-html="home.fact.5.p">При создании сборки можно отметить «Больше FPS», «Шейдеры» и «Игра с друзьями» (e4mc). Готовую сборку можно экспортировать и импортировать файлом <code>.mrpack</code>.</p>
           </div>
           <div class="fact-item">
-            <h4>Обновления и язык</h4>
-            <p>Интерфейс на русском и английском (переключение в настройках). При выходе релиза версия в шапке окна подсвечивается, проверяет SHA-256 и запускает обновление.</p>
+            <h4 data-i18n="home.fact.6.h4">Обновления и язык</h4>
+            <p data-i18n="home.fact.6.p">Интерфейс на русском и английском (переключение в настройках). При выходе релиза версия в шапке окна подсвечивается, проверяет SHA-256 и запускает обновление.</p>
           </div>
         </div>
       </div>
@@ -177,13 +188,13 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Три стиля интерфейса</h2>
-            <p class="section-sub">Меняются шрифты, текстуры, форма кнопок и оформление экрана запуска.</p>
+            <h2 data-i18n="home.styles.h2">Три стиля интерфейса</h2>
+            <p class="section-sub" data-i18n="home.styles.sub">Меняются шрифты, текстуры, форма кнопок и оформление экрана запуска.</p>
           </div>
           <div class="tabs style-tabs" role="tablist" aria-label="Стили интерфейса Helios" id="theme-tabs">
-            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-theme-pick="observatory">Обсерватория</button>
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-theme-pick="observatory" data-i18n="home.styles.obs">Обсерватория</button>
             <button type="button" class="tab tab-mc" role="tab" aria-selected="false" data-theme-pick="minecraft">Minecraft</button>
-            <button type="button" class="tab tab-ny" role="tab" aria-selected="false" data-theme-pick="newyear">Новый год</button>
+            <button type="button" class="tab tab-ny" role="tab" aria-selected="false" data-theme-pick="newyear" data-i18n="home.styles.ny">Новый год</button>
           </div>
         </div>
 
@@ -196,7 +207,7 @@
             height="900"
             loading="lazy"
           >
-          <figcaption class="style-caption" id="style-caption">
+          <figcaption class="style-caption" id="style-caption" data-i18n-html="home.styles.caption">
             <strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, скруглённые панели и живой WebGL-шейдер чёрной дыры (в настройках можно вернуть ANSI-арт).
           </figcaption>
         </figure>
@@ -207,8 +218,8 @@
     <section class="section" id="compare">
       <div class="container">
         <div class="section-head section-head-col">
-          <h2>Сравнение</h2>
-          <p class="section-sub">Чем отличается от Modrinth App и Prism Launcher.</p>
+          <h2 data-i18n="home.cmp.h2">Сравнение</h2>
+          <p class="section-sub" data-i18n="home.cmp.sub">Чем отличается от Modrinth App и Prism Launcher.</p>
         </div>
 
         <div class="table-wrap">
@@ -223,55 +234,55 @@
             </thead>
             <tbody>
               <tr>
-                <td>Установщик Windows</td>
+                <td data-i18n="home.cmp.r1.k">Установщик Windows</td>
                 <td class="col-helios"><strong data-release-size-full>3.56 МБ</strong></td>
-                <td>Компактный (Tauri)</td>
-                <td>~20–40 МБ (Qt)</td>
+                <td data-i18n="home.cmp.r1.m">Компактный (Tauri)</td>
+                <td data-i18n="home.cmp.r1.p">~20–40 МБ (Qt)</td>
               </tr>
               <tr>
-                <td>Реклама в интерфейсе</td>
-                <td class="col-helios"><span class="yes">Нет</span></td>
-                <td>Баннер в сайдбаре (отключается в Modrinth+)</td>
-                <td><span class="yes">Нет</span></td>
+                <td data-i18n="home.cmp.r2.k">Реклама в интерфейсе</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r2.h"><span class="yes">Нет</span></td>
+                <td data-i18n="home.cmp.r2.m">Баннер в сайдбаре (отключается в Modrinth+)</td>
+                <td data-i18n-html="home.cmp.r2.p"><span class="yes">Нет</span></td>
               </tr>
               <tr>
-                <td>Разбор вылетов на русском + автоустановка мода</td>
-                <td class="col-helios"><span class="yes">Есть</span></td>
-                <td>Нет</td>
-                <td>Нет</td>
+                <td data-i18n="home.cmp.r3.k">Разбор вылетов на русском + автоустановка мода</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r3.h"><span class="yes">Есть</span></td>
+                <td data-i18n="home.cmp.r3.m">Нет</td>
+                <td data-i18n="home.cmp.r3.p">Нет</td>
               </tr>
               <tr>
-                <td>Локальный скин в одиночной игре</td>
-                <td class="col-helios"><span class="yes">Подключается сам</span></td>
-                <td>Вручную через мод</td>
-                <td>Вручную через мод</td>
+                <td data-i18n="home.cmp.r4.k">Локальный скин в одиночной игре</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r4.h"><span class="yes">Подключается сам</span></td>
+                <td data-i18n="home.cmp.r4.m">Вручную через мод</td>
+                <td data-i18n="home.cmp.r4.p">Вручную через мод</td>
               </tr>
               <tr>
-                <td>Предзагрузка библиотек Forge 1.12.2</td>
-                <td class="col-helios"><span class="yes">Есть</span></td>
-                <td>Зависит от инсталлера</td>
-                <td>Через стандартный загрузчик</td>
+                <td data-i18n="home.cmp.r5.k">Предзагрузка библиотек Forge 1.12.2</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r5.h"><span class="yes">Есть</span></td>
+                <td data-i18n="home.cmp.r5.m">Зависит от инсталлера</td>
+                <td data-i18n="home.cmp.r5.p">Через стандартный загрузчик</td>
               </tr>
               <tr>
-                <td>Источники модов</td>
-                <td class="col-helios"><strong>Modrinth, CurseForge</strong> (по API-ключу)</td>
+                <td data-i18n="home.cmp.r6.k">Источники модов</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r6.h"><strong>Modrinth, CurseForge</strong> (по API-ключу)</td>
                 <td>Modrinth</td>
                 <td><strong>Modrinth, CurseForge, FTB, Technic</strong></td>
               </tr>
               <tr>
-                <td>Песочница модов (sandboxing)</td>
-                <td class="col-helios">Изоляция папок сборок</td>
-                <td><strong>Есть опционально</strong></td>
-                <td>Изоляция папок сборок</td>
+                <td data-i18n="home.cmp.r7.k">Песочница модов (sandboxing)</td>
+                <td class="col-helios" data-i18n="home.cmp.r7.h">Изоляция папок сборок</td>
+                <td data-i18n-html="home.cmp.r7.m"><strong>Есть опционально</strong></td>
+                <td data-i18n="home.cmp.r7.p">Изоляция папок сборок</td>
               </tr>
               <tr>
-                <td>Исходный код</td>
-                <td class="col-helios"><span class="yes">Открытый (GPL-3.0)</span></td>
-                <td>Открытый (GPL-3.0)</td>
-                <td>Открытый (GPL-3.0)</td>
+                <td data-i18n="home.cmp.r8.k">Исходный код</td>
+                <td class="col-helios" data-i18n-html="home.cmp.r8.h"><span class="yes">Открытый (GPL-3.0)</span></td>
+                <td data-i18n="home.cmp.r8.m">Открытый (GPL-3.0)</td>
+                <td data-i18n="home.cmp.r8.p">Открытый (GPL-3.0)</td>
               </tr>
               <tr>
-                <td>Платформы</td>
+                <td data-i18n="home.cmp.r9.k">Платформы</td>
                 <td class="col-helios">Windows x64</td>
                 <td>Windows, macOS, Linux</td>
                 <td>Windows, macOS, Linux</td>
@@ -287,9 +298,9 @@
       <div class="container">
         <div class="download-card">
           <div class="download-main">
-            <div class="dl-kicker">Релиз <span data-release-tag>v1.0.6</span></div>
-            <h2>Скачать для Windows</h2>
-            <p class="dl-sub">
+            <div class="dl-kicker"><span data-i18n="home.dl.kicker">Релиз</span> <span data-release-tag>v1.0.6</span></div>
+            <h2 data-i18n="home.dl.h2">Скачать для Windows</h2>
+            <p class="dl-sub" data-i18n-html="home.dl.sub">
               Один установщик, без фоновых служб. Обезличенные отчёты об ошибках (без ника, UUID, токенов, IP, адресов серверов и имени пользователя Windows) можно посмотреть и отключить в настройках. Локальный профиль работает с серверами без лицензии (<code>online-mode=false</code>), для лицензионных серверов нужен вход через Microsoft и Minecraft: Java Edition.
             </p>
             <div class="hero-actions">
@@ -297,26 +308,26 @@
                 <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></svg>
                 <span data-download-label>Скачать Helios_1.0.6_x64-setup.exe</span>
               </a>
-              <a class="btn btn-ghost btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">Все релизы</a>
-              <a class="btn-subtle" href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">Открытый код</a>
+              <a class="btn btn-ghost btn-lg" href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="home.dl.all">Все релизы</a>
+              <a class="btn-subtle" href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer" data-i18n="nav.source">Открытый код</a>
               <a class="btn-subtle" href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
             </div>
           </div>
 
           <div class="download-specs">
             <div class="spec-item">
-              <span class="spec-k">Система</span>
+              <span class="spec-k" data-i18n="home.dl.sys">Система</span>
               <span class="spec-v">Windows 10 / 11 (x64)</span>
             </div>
             <div class="spec-item">
-              <span class="spec-k">Размер файла</span>
+              <span class="spec-k" data-i18n="home.dl.size">Размер файла</span>
               <span class="spec-v" data-release-size-full>3.56 МБ</span>
             </div>
             <div class="spec-item spec-hash">
               <span class="spec-k">SHA-256</span>
               <div class="hash-row">
                 <code id="release-sha256">ed6d1b4df903e3eba289d032e94299d0b50124a756852472add88bc40c3038fc</code>
-                <button type="button" class="copy-btn" id="copy-sha" aria-label="Скопировать SHA-256">Копировать</button>
+                <button type="button" class="copy-btn" id="copy-sha" aria-label="Copy SHA-256" data-i18n="home.dl.copy">Копировать</button>
               </div>
             </div>
           </div>
@@ -329,19 +340,22 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="brand-word">Helios</span>
-        <p class="footer-note">Неофициальный лаунчер Minecraft: Java Edition. Не связан с Mojang Studios, Microsoft, Modrinth, CurseForge, Fabric, Quilt, Forge или NeoForge.</p>
+        <p class="footer-note" data-i18n="footer.note">Неофициальный лаунчер Minecraft: Java Edition. Не связан с Mojang Studios, Microsoft, Modrinth, CurseForge, Fabric, Quilt, Forge или NeoForge.</p>
       </div>
       <div class="footer-links">
-        <a href="#preview">Скриншоты</a>
-        <a href="#features">Возможности</a>
-        <a href="#compare">Сравнение</a>
-        <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">Исходный код</a>
+        <a href="#preview" data-i18n="nav.screenshots">Скриншоты</a>
+        <a href="#features" data-i18n="nav.features">Возможности</a>
+        <a href="#compare" data-i18n="nav.compare">Сравнение</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Конфиденциальность</a>
+        <a href="./terms.html" data-i18n="nav.terms">Условия использования</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer" data-i18n="nav.source">Исходный код</a>
         <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
-        <a href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">Релизы</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="nav.releases">Релизы</a>
       </div>
     </div>
   </footer>
 
+  <script src="./i18n.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

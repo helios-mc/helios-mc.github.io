@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Условия использования — Helios</title>
+  <meta name="description" content="Условия использования лаунчера Helios: лицензия GPL-3.0, требования Mojang и Microsoft, правила работы с модами, сборками и сторонними API.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/32x32.png">
+  <link rel="apple-touch-icon" href="./assets/icons/128x128.png">
+  <link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./legal.css">
+</head>
+<body class="legal-page" data-title-key="terms.title">
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Helios">
+        <span class="brand-word">Helios</span>
+      </a>
+      <nav class="header-nav" aria-label="Навигация">
+        <a href="./index.html" data-i18n="nav.home">Главная</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Конфиденциальность</a>
+        <a href="./terms.html" aria-current="page" style="color:var(--text)" data-i18n="nav.terms">Условия использования</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="ru" aria-pressed="true">
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-ru" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-ru" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-ru"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-ru)"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z" fill="#f3f4f6"/><path d="M1.8 9.0 C7.5 11.9 18 5.5 26.2 8.7 V13.3 C18 10.1 7.5 16.5 1.8 13.6 Z" fill="#0044b8"/><path d="M1.8 13.6 C7.5 16.5 18 10.1 26.2 13.3 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z" fill="#d4261f"/><rect width="28" height="22" fill="url(#fg-ru)"/><rect width="28" height="22" fill="url(#fv-ru)"/></g></svg>
+            <span>RU</span>
+          </button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">
+            <span>EN</span>
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-us" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-us" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-us"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-us)"><rect width="28" height="22" fill="#f3f4f6"/><g fill="#cf222e"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V5.65 C18 2.45 7.5 8.85 1.8 5.95 Z"/><path d="M1.8 7.45 C7.5 10.35 18 3.95 26.2 7.15 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z"/><path d="M1.8 10.5 C7.5 13.4 18 7.0 26.2 10.2 V11.75 C18 8.55 7.5 14.95 1.8 12.05 Z"/><path d="M1.8 13.55 C7.5 16.45 18 10.05 26.2 13.25 V14.8 C18 11.6 7.5 18.0 1.8 15.1 Z"/><path d="M1.8 16.65 C7.5 19.55 18 13.15 26.2 16.35 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></g><path d="M1.8 4.4 C6.2 6.6 10.6 4.8 13.4 3.7 V11.3 C10.6 12.4 6.2 14.2 1.8 12.05 Z" fill="#183a80"/><g fill="#f5f6f7"><circle cx="3.8" cy="6.6" r=".58"/><circle cx="6.2" cy="7.0" r=".58"/><circle cx="8.6" cy="6.7" r=".58"/><circle cx="11.0" cy="6.0" r=".58"/><circle cx="5.0" cy="8.7" r=".58"/><circle cx="7.4" cy="8.8" r=".58"/><circle cx="9.8" cy="8.2" r=".58"/><circle cx="3.8" cy="10.4" r=".58"/><circle cx="6.2" cy="10.8" r=".58"/><circle cx="8.6" cy="10.5" r=".58"/><circle cx="11.0" cy="9.8" r=".58"/></g><rect width="28" height="22" fill="url(#fg-us)"/><rect width="28" height="22" fill="url(#fv-us)"/></g></svg>
+          </button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="./index.html#download" data-i18n="nav.download">Скачать</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero legal-hero">
+      <div class="container">
+        <nav class="legal-breadcrumb" aria-label="Breadcrumb">
+          <a href="./index.html">Helios</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="terms.crumb">Условия использования</span>
+        </nav>
+        <h1 class="legal-title" data-i18n="terms.h1">Условия использования</h1>
+        <p class="legal-lead" data-i18n="terms.lead">
+          Простые и понятные правила использования Helios: что разрешает лицензия GPL-3.0, как проект относится к правам Mojang и авторов модов и за что каждый отвечает со своей стороны.
+        </p>
+        <div class="legal-meta">
+          <div class="legal-meta-info">
+            <span data-i18n-html="terms.meta.upd">Обновлено <strong>31 декабря 2026</strong></span>
+            <span>Helios <strong>1.0.7</strong></span>
+            <span data-i18n-html="terms.meta.lic">Лицензия <strong>GPL-3.0-only</strong></span>
+          </div>
+          <nav class="legal-doc-tabs" aria-label="Documents">
+            <a href="./privacy.html" data-i18n="nav.privacy">Конфиденциальность</a>
+            <a href="./terms.html" class="is-active" aria-current="page" data-i18n="nav.terms">Условия использования</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-summary-section" aria-label="Summary">
+      <div class="container">
+        <div class="tldr-grid">
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 8v8l7.5 4.5 7.5-4.5V8L12 3Z"/><path d="M4.5 8 12 12.5 19.5 8M12 12.5v8"/></svg>
+            </span>
+            <h3 data-i18n="terms.tldr.1.h3">Открытый код GPL-3.0</h3>
+            <p data-i18n="terms.tldr.1.p">Бесплатно использовать, изучать и форкать можно свободно — при условии сохранения открытого кода под GPL-3.0.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h13"/><circle cx="18" cy="17" r="2.2"/></svg>
+            </span>
+            <h3 data-i18n="terms.tldr.2.h3">Нужна лицензия Minecraft</h3>
+            <p data-i18n="terms.tldr.2.p">Helios не продаёт, не раздаёт и не взламывает игру. Товарные знаки принадлежат Mojang и Microsoft.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8 21 19H3L12 3.8Z"/><path d="M12 9.5v4.5M12 16.7v.1"/></svg>
+            </span>
+            <h3 data-i18n="terms.tldr.3.h3">Поставка «как есть»</h3>
+            <p data-i18n="terms.tldr.3.p">Делайте резервные копии важных миров: лаунчер предоставляется без гарантий на условиях GPL-3.0.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18 22 12l-6-6M8 6 2 12l6 6"/></svg>
+            </span>
+            <h3 data-i18n="terms.tldr.4.h3">Уважение к авторам модов</h3>
+            <p data-i18n="terms.tldr.4.p">Ограничения CurseForge и Modrinth соблюдаются: запрещённые к API файлы не обходятся.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-body-section">
+      <div class="container">
+        <article class="legal-article">
+          <nav class="legal-jump" aria-label="Sections">
+            <a href="#accept" data-i18n="terms.j.1">Принятие</a>
+            <a href="#license" data-i18n="terms.j.2">Лицензия</a>
+            <a href="#minecraft" data-i18n="terms.j.3">Minecraft</a>
+            <a href="#content" data-i18n="terms.j.4">Моды и API</a>
+            <a href="#acceptable" data-i18n="terms.j.5">Правила</a>
+            <a href="#security" data-i18n="terms.j.6">Ключи</a>
+            <a href="#warranty" data-i18n="terms.j.7">Гарантии</a>
+            <a href="#updates" data-i18n="terms.j.8">Обновления</a>
+            <a href="#contacts" data-i18n="terms.j.9">Контакты</a>
+          </nav>
+
+          <section class="legal-section" id="accept">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s1.h2">1. Принятие условий</h2>
+            </div>
+            <p data-i18n-html="terms.s1.p1">
+              Скачивая, устанавливая или запуская лаунчер <strong>Helios</strong>, а также пользуясь этим сайтом, вы соглашаетесь с настоящими Условиями использования и <a href="./privacy.html">Политикой конфиденциальности</a>.
+            </p>
+            <p data-i18n="terms.s1.p2">
+              Если вы не согласны с каким-либо пунктом, просто не устанавливайте и не используйте приложение. Пользователям младше 18 лет рекомендуется пользоваться Helios и сторонними платформами с согласия родителей или законных представителей.
+            </p>
+          </section>
+
+          <section class="legal-section" id="license">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s2.h2">2. Лицензия и статус проекта</h2>
+            </div>
+            <p data-i18n-html="terms.s2.p1">
+              Исходный код Helios распространяется по лицензии <strong>GNU General Public License v3.0 (GPL-3.0-only)</strong>. Полный текст лицензии доступен в файле <a href="https://github.com/mikkya2123-ship-it/Helios/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE на GitHub</a>.
+            </p>
+            <ul class="legal-list">
+              <li data-i18n="terms.s2.l1">Вы вправе бесплатно скачивать, изучать, изменять и распространять Helios на условиях GPL-3.0.</li>
+              <li data-i18n-html="terms.s2.l2">Любые публичные форки и производные сборки должны также распространяться с открытым исходным кодом под GPL-3.0 с указанием авторства <code>mikkya2123-ship-it</code>.</li>
+              <li data-i18n-html="terms.s2.l3">Helios — <strong>неофициальный</strong> проект и не аффилирован с Mojang Studios, Microsoft, Modrinth, CurseForge, Overwolf, Fabric, Quilt, MinecraftForge, NeoForged или Discord.</li>
+              <li data-i18n-html="terms.s2.l4">Название «Minecraft», игровые ресурсы и связанные товарные знаки принадлежат <strong>Mojang Synergies AB</strong> и <strong>Microsoft Corporation</strong>.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="minecraft">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s3.h2">3. Minecraft и аккаунты</h2>
+            </div>
+            <p data-i18n-html="terms.s3.p1">
+              Для игры в Minecraft: Java Edition вам необходима <strong>лицензионная копия игры</strong>, приобретённая у Mojang / Microsoft, и соблюдение официальных <a href="https://www.minecraft.net/en-us/usage-guidelines" target="_blank" rel="noopener noreferrer">Minecraft Usage Guidelines</a> и EULA.
+            </p>
+            <p data-i18n-html="terms.s3.p2">
+              Helios не содержит игровых файлов внутри установщика, не взламывает защиту и не предоставляет бесплатный доступ к лицензионным серверам. Локальный офлайн-профиль (включая импорт офлайн-UUID из Prism / Freesm) предназначен для одиночной игры, LAN и частных серверов с <code>online-mode=false</code> и не освобождает от обязанности владеть лицензией.
+            </p>
+          </section>
+
+          <section class="legal-section" id="content">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s4.h2">4. Моды, сборки и сторонние API</h2>
+            </div>
+            <p data-i18n="terms.s4.p1">
+              Моды, шейдеры, ресурспаки, датапаки, модпаки и скины загружаются напрямую со сторонних платформ (Modrinth, CurseForge, Crafty, MineSkin и др.) и принадлежат их соответствующим авторам.
+            </p>
+            <ul class="legal-list">
+              <li data-i18n-html="terms.s4.l1"><strong>CurseForge:</strong> если автор запретил прямое скачивание через сторонний API (<code>allowModDistribution: false</code>), Helios не обходит это ограничение, а показывает прямую ссылку для ручной загрузки с официальной страницы.</li>
+              <li data-i18n-html="terms.s4.l2"><strong>Файлы сборок (<code>.mrpack</code>, <code>.zip</code>, <code>.hpack</code> и коды <code>HELIOS1-...</code>):</strong> проверяйте источник перед установкой чужих сборок. Коды и файлы не гарантируют безопасность или совместимость сторонних модов и конфигов.</li>
+              <li data-i18n-html="terms.s4.l3"><strong>Внешние правила:</strong> работая с Microsoft, Modrinth, CurseForge, exaroton, Pterodactyl или Discord, вы самостоятельно соблюдаете их пользовательские соглашения и лимиты API.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="acceptable">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s5.h2">5. Допустимое использование</h2>
+            </div>
+            <p data-i18n-html="terms.s5.p1">Используя Helios, вы соглашаетесь <strong>не</strong> делать следующего:</p>
+            <ul class="legal-list">
+              <li data-i18n-html="terms.s5.l1">Не использовать лаунчер и его формат сборок (<code>.hpack</code> / <code>.mrpack</code>) для распространения вредоносного ПО, фишинга или чужих конфиденциальных ключей.</li>
+              <li data-i18n="terms.s5.l2">Не пытаться обходить ограничения авторов модов, защиты API или чужих игровых серверов.</li>
+              <li data-i18n="terms.s5.l3">Не перегружать публичные сервисы (включая endpoint отчётов об ошибках, Modrinth, CurseForge и GitHub) автоматизированным спамом или злоумышленными запросами.</li>
+              <li data-i18n-html="terms.s5.l4">Не выдавать модифицированные форки Helios за официальную сборку от <code>mikkya2123-ship-it</code>.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="security">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s6.h2">6. Свои API-ключи, токены и серверы</h2>
+            </div>
+            <p data-i18n="terms.s6.p1">
+              Некоторые функции Helios используют ваши собственные идентификаторы и ключи: Azure Client ID для входа Microsoft, API-ключ CurseForge, Discord Application ID, токены панелей серверов (exaroton / Pterodactyl) или доступы SFTP.
+            </p>
+            <p data-i18n-html="terms.s6.p2">
+              Вы несёте ответственность за сохранность своих ключей, прав доступа на серверах и соблюдение правил тех сервисов, где вы эти ключи выпустили. Никогда не передавайте другим людям файлы <code>server_secrets.bin</code> и скриншоты с вашими ключами.
+            </p>
+          </section>
+
+          <section class="legal-section" id="warranty">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s7.h2">7. Отказ от гарантий и ограничение ответственности</h2>
+            </div>
+            <div class="legal-callout legal-callout-warn">
+              <div class="legal-callout-title" data-i18n="terms.s7.call.t">Поставка «как есть» (AS IS)</div>
+              <span data-i18n="terms.s7.call.p">В соответствии с разделами 15 и 16 лицензии GPL-3.0, Helios предоставляется без каких-либо явных или подразумеваемых гарантий работоспособности, пригодности для конкретной цели или отсутствия ошибок.</span>
+            </div>
+            <p data-i18n="terms.s7.p1">
+              Автор проекта и контрибьюторы не несут ответственности за потерю миров или файлов из-за сбоев модов, обновлений игры или оборудования, за блокировки на сторонних серверах, за действия авторов сторонних модов/сборок, а также за временную недоступность API (Mojang, Microsoft, Modrinth, CurseForge, GitHub и др.).
+            </p>
+            <p data-i18n="terms.s7.p2">
+              Хотя Helios умеет создавать резервные копии миров автоматически, перед крупным обновлением сборки или модов рекомендуем хранить отдельную копию важных миров.
+            </p>
+          </section>
+
+          <section class="legal-section" id="updates">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s8.h2">8. Обновления и прекращение использования</h2>
+            </div>
+            <p data-i18n="terms.s8.p1">
+              Helios может проверять наличие новых релизов через GitHub Releases и предлагать установить обновление после проверки SHA-256. Обновление всегда запускается только по вашему подтверждению — скрытой автоустановки нет.
+            </p>
+            <p data-i18n-html="terms.s8.p2">
+              Автор может в любой момент менять функциональность, приостанавливать или прекращать поддержку отдельных интеграций (например, при изменении сторонних API). Вы вправе прекратить использование лаунчера в любое время, просто удалив программу и папку <code>%APPDATA%\Helios</code>.
+            </p>
+          </section>
+
+          <section class="legal-section" id="contacts">
+            <div class="legal-section-head">
+              <h2 data-i18n="terms.s9.h2">9. Изменения условий и контакты</h2>
+            </div>
+            <p data-i18n="terms.s9.p1">
+              Условия могут обновляться вместе с новыми версиями лаунчера. Актуальная редакция всегда публикуется на этой странице с датой обновления сверху. Продолжая пользоваться Helios после публикации обновлённой версии условий, вы принимаете её.
+            </p>
+            <ul class="legal-list">
+              <li data-i18n-html="terms.s9.l1">Сообщить об ошибке или правовом вопросе: <a href="https://github.com/mikkya2123-ship-it/Helios/issues" target="_blank" rel="noopener noreferrer">github.com/mikkya2123-ship-it/Helios/issues</a></li>
+              <li data-i18n-html="terms.s9.l2">Официальный Telegram-канал: <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">t.me/helios_launcher</a></li>
+              <li data-i18n-html="terms.s9.l3">Релизы и история версий: <a href="https://github.com/mikkya2123-ship-it/Helios-Releases/releases" target="_blank" rel="noopener noreferrer">github.com/mikkya2123-ship-it/Helios-Releases/releases</a></li>
+            </ul>
+            <p data-i18n="terms.s9.p2">
+              Если у вас есть претензии по товарным знакам, ссылкам или содержанию сайта, напишите через GitHub Issues — мы оперативно рассмотрим обращение.
+            </p>
+          </section>
+
+          <div class="legal-cross">
+            <a class="legal-cross-card" href="./privacy.html">
+              <span class="legal-cross-k" data-i18n="terms.cross1.k">Связанный документ</span>
+              <span class="legal-cross-v" data-i18n-html="terms.cross1.v">Политика конфиденциальности <span aria-hidden="true">→</span></span>
+              <span class="legal-cross-desc" data-i18n="terms.cross1.d">Что хранится локально, как чистятся отчёты об ошибках и какие API вызываются.</span>
+            </a>
+            <a class="legal-cross-card" href="https://github.com/mikkya2123-ship-it/Helios/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">
+              <span class="legal-cross-k" data-i18n="terms.cross2.k">Полный текст лицензии</span>
+              <span class="legal-cross-v" data-i18n-html="terms.cross2.v">GNU GPL v3.0 <span aria-hidden="true">↗</span></span>
+              <span class="legal-cross-desc" data-i18n="terms.cross2.d">Официальная лицензия исходного кода проекта Helios на GitHub.</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">Helios</span>
+        <p class="footer-note" data-i18n="footer.note">Неофициальный лаунчер Minecraft: Java Edition. Не связан с Mojang Studios, Microsoft, Modrinth, CurseForge, Fabric, Quilt, Forge или NeoForge.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html" data-i18n="nav.home">Главная</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Конфиденциальность</a>
+        <a href="./terms.html" data-i18n="nav.terms">Условия использования</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./i18n.js" defer></script>
+  <script src="./legal.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Helios</title>
+  <meta name="description" content="Как лаунчер Helios и сайт обращаются с данными: локальное хранение, DPAPI-шифрование, токены Microsoft, очищенные отчёты об ошибках и сторонние API.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/32x32.png">
+  <link rel="apple-touch-icon" href="./assets/icons/128x128.png">
+  <link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./legal.css">
+</head>
+<body class="legal-page" data-title-key="priv.title">
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Helios">
+        <span class="brand-word">Helios</span>
+      </a>
+      <nav class="header-nav" aria-label="Навигация">
+        <a href="./index.html" data-i18n="nav.home">Главная</a>
+        <a href="./privacy.html" aria-current="page" style="color:var(--text)" data-i18n="nav.privacy">Конфиденциальность</a>
+        <a href="./terms.html" data-i18n="nav.terms">Условия использования</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="ru" aria-pressed="true">
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-ru" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-ru" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-ru"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-ru)"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z" fill="#f3f4f6"/><path d="M1.8 9.0 C7.5 11.9 18 5.5 26.2 8.7 V13.3 C18 10.1 7.5 16.5 1.8 13.6 Z" fill="#0044b8"/><path d="M1.8 13.6 C7.5 16.5 18 10.1 26.2 13.3 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z" fill="#d4261f"/><rect width="28" height="22" fill="url(#fg-ru)"/><rect width="28" height="22" fill="url(#fv-ru)"/></g></svg>
+            <span>RU</span>
+          </button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">
+            <span>EN</span>
+            <svg class="lang-flag" viewBox="0 0 28 22" aria-hidden="true"><defs><linearGradient id="fg-us" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".12" stop-color="#000" stop-opacity=".06"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".54" stop-color="#000" stop-opacity=".12"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset=".92" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="fv-us" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".1" stop-color="#fff" stop-opacity=".08"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient><clipPath id="fl-us"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></clipPath></defs><g clip-path="url(#fl-us)"><rect width="28" height="22" fill="#f3f4f6"/><g fill="#cf222e"><path d="M1.8 4.4 C7.5 7.3 18 0.9 26.2 4.1 V5.65 C18 2.45 7.5 8.85 1.8 5.95 Z"/><path d="M1.8 7.45 C7.5 10.35 18 3.95 26.2 7.15 V8.7 C18 5.5 7.5 11.9 1.8 9.0 Z"/><path d="M1.8 10.5 C7.5 13.4 18 7.0 26.2 10.2 V11.75 C18 8.55 7.5 14.95 1.8 12.05 Z"/><path d="M1.8 13.55 C7.5 16.45 18 10.05 26.2 13.25 V14.8 C18 11.6 7.5 18.0 1.8 15.1 Z"/><path d="M1.8 16.65 C7.5 19.55 18 13.15 26.2 16.35 V17.9 C18 14.7 7.5 21.1 1.8 18.2 Z"/></g><path d="M1.8 4.4 C6.2 6.6 10.6 4.8 13.4 3.7 V11.3 C10.6 12.4 6.2 14.2 1.8 12.05 Z" fill="#183a80"/><g fill="#f5f6f7"><circle cx="3.8" cy="6.6" r=".58"/><circle cx="6.2" cy="7.0" r=".58"/><circle cx="8.6" cy="6.7" r=".58"/><circle cx="11.0" cy="6.0" r=".58"/><circle cx="5.0" cy="8.7" r=".58"/><circle cx="7.4" cy="8.8" r=".58"/><circle cx="9.8" cy="8.2" r=".58"/><circle cx="3.8" cy="10.4" r=".58"/><circle cx="6.2" cy="10.8" r=".58"/><circle cx="8.6" cy="10.5" r=".58"/><circle cx="11.0" cy="9.8" r=".58"/></g><rect width="28" height="22" fill="url(#fg-us)"/><rect width="28" height="22" fill="url(#fv-us)"/></g></svg>
+          </button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="./index.html#download" data-i18n="nav.download">Скачать</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero legal-hero">
+      <div class="container">
+        <nav class="legal-breadcrumb" aria-label="Breadcrumb">
+          <a href="./index.html">Helios</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="priv.crumb">Политика конфиденциальности</span>
+        </nav>
+        <h1 class="legal-title" data-i18n="priv.h1">Политика конфиденциальности</h1>
+        <p class="legal-lead" data-i18n="priv.lead">
+          Коротко и честно о том, какие данные Helios хранит у вас на компьютере, какие запросы отправляет сторонним сервисам и что именно попадает в отчёты об ошибках. Без скрытого трекинга и мелкого шрифта.
+        </p>
+        <div class="legal-meta">
+          <div class="legal-meta-info">
+            <span data-i18n-html="priv.meta.upd">Обновлено <strong>31 декабря 2026</strong></span>
+            <span>Helios <strong>1.0.7</strong></span>
+            <span data-i18n-html="priv.meta.lic">Лицензия <strong>GPL-3.0</strong></span>
+          </div>
+          <nav class="legal-doc-tabs" aria-label="Documents">
+            <a href="./privacy.html" class="is-active" aria-current="page" data-i18n="nav.privacy">Конфиденциальность</a>
+            <a href="./terms.html" data-i18n="nav.terms">Условия использования</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-summary-section" aria-label="Summary">
+      <div class="container">
+        <div class="tldr-grid">
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19.5 6v5.4c0 4.6-3 8.1-7.5 9.6-4.5-1.5-7.5-5-7.5-9.6V6L12 3Z"/><path d="m8.8 12 2.3 2.3 4.2-4.4"/></svg>
+            </span>
+            <h3 data-i18n="priv.tldr.1.h3">Без рекламы и продажи данных</h3>
+            <p data-i18n="priv.tldr.1.p">В лаунчере и на сайте нет рекламных сетей, счётчиков аналитики и профилирования пользователей.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5"/></svg>
+            </span>
+            <h3 data-i18n="priv.tldr.2.h3">Секреты шифруются локально</h3>
+            <p data-i18n="priv.tldr.2.p">API-ключи (CurseForge, панели серверов) защищаются Windows DPAPI и остаются на вашем ПК.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+            </span>
+            <h3 data-i18n="priv.tldr.3.h3">Токены только в памяти</h3>
+            <p data-i18n="priv.tldr.3.p">Access/refresh-токены Microsoft не записываются на диск и очищаются при закрытии окна.</p>
+          </article>
+          <article class="tldr-card">
+            <span class="tldr-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            <h3 data-i18n="priv.tldr.4.h3">Отключаемые отчёты</h3>
+            <p data-i18n="priv.tldr.4.p">Перед отправкой вылетов вырезаются ник, UUID, токены, IP и пути. Выключается в один клик.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-body-section">
+      <div class="container">
+        <article class="legal-article">
+          <nav class="legal-jump" aria-label="Sections">
+            <a href="#scope" data-i18n="priv.j.1">Область действия</a>
+            <a href="#local" data-i18n="priv.j.2">Локальные данные</a>
+            <a href="#auth" data-i18n="priv.j.3">Аккаунты</a>
+            <a href="#telemetry" data-i18n="priv.j.4">Отчёты</a>
+            <a href="#discord" data-i18n="priv.j.5">Discord и импорт</a>
+            <a href="#services" data-i18n="priv.j.6">API и сервисы</a>
+            <a href="#website" data-i18n="priv.j.7">Cookies</a>
+            <a href="#security" data-i18n="priv.j.8">Удаление</a>
+            <a href="#changes" data-i18n="priv.j.9">Контакты</a>
+          </nav>
+
+          <section class="legal-section" id="scope">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s1.h2">1. Кто мы и область действия</h2>
+            </div>
+            <p data-i18n-html="priv.s1.p1">
+              Эта политика распространяется на настольное приложение <strong>Helios</strong> для Windows (исходный код открыт в репозитории <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">mikkya2123-ship-it/Helios</a>) и на этот официальный сайт.
+            </p>
+            <p data-i18n-html="priv.s1.p2">
+              Helios — независимый неофициальный проект с открытым исходным кодом под лицензией <strong>GPL-3.0</strong>, поддерживаемый автором <code>mikkya2123-ship-it</code>. Он не связан с Mojang Studios, Microsoft, Modrinth, CurseForge (Overwolf), Fabric, Quilt, MinecraftForge, NeoForged или Discord.
+            </p>
+          </section>
+
+          <section class="legal-section" id="local">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s2.h2">2. Что хранится локально на вашем ПК</h2>
+            </div>
+            <p data-i18n-html="priv.s2.p1">
+              Все рабочие файлы лаунчера находятся в папке <code>%APPDATA%\Helios</code> (либо в каталоге из переменной окружения <code>HELIOS_HOME</code>). Helios не создаёт скрытых фоновых служб и не отправляет эту папку автору проекта.
+            </p>
+            <ul class="legal-list">
+              <li data-i18n-html="priv.s2.l1"><strong>Настройки и инстансы</strong> (<code>helios.json</code>): список сборок, выбранные версии, память, путь к Java, тема, язык, время в игре, сохранённые серверы и локальный профиль (ник и UUID, без токенов).</li>
+              <li data-i18n-html="priv.s2.l2"><strong>Зашифрованные секреты</strong> (<code>server_secrets.bin</code>): если вы добавили свой API-ключ CurseForge или доступы к панелям серверов / SFTP, они шифруются средствами Windows <strong>DPAPI</strong> и привязаны к вашей учётной записи Windows.</li>
+              <li data-i18n-html="priv.s2.l3"><strong>Игровые данные</strong>: моды, миры, резервные копии миров (<code>.helios/world_backups</code>), скриншоты, конфиги, логи, общие библиотеки, ресурсы и Java runtime Mojang.</li>
+              <li data-i18n-html="priv.s2.l4"><strong>Лёгкий экспорт сборок</strong> (коды <code>HELIOS1-...</code> и файлы <code>.hpack</code>): формируются локально только по вашей команде и не содержат токенов, API-ключей, паролей, миров и внутренних файлов <code>.helios/</code>.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="auth">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s3.h2">3. Аккаунты и авторизация</h2>
+            </div>
+            <h3 data-i18n="priv.s3.h3a">Microsoft-аккаунт (OAuth device-code)</h3>
+            <p data-i18n-html="priv.s3.p1">
+              Вход выполняется через ваше собственное публичное приложение Microsoft Entra ID (Azure Client ID). Пароль вводится исключительно на официальной странице Microsoft (<code>microsoft.com/link</code>) — Helios его не видит и не обрабатывает.
+            </p>
+            <p data-i18n-html="priv.s3.p2">
+              Полученные токены Xbox Live, XSTS и Minecraft Services используются только для проверки лицензии Java Edition и запуска игры. <strong>Access- и refresh-токены хранятся исключительно в оперативной памяти</strong> до закрытия окна Helios и не записываются на диск.
+            </p>
+            <h3 data-i18n="priv.s3.h3b">Локальный офлайн-профиль</h3>
+            <p data-i18n-html="priv.s3.p3">
+              Если вы выбираете локальный профиль, Helios сохраняет только указанный никнейм и UUID (вычисленный по стандартному правилу <code>OfflinePlayer</code> либо перенесённый из Prism / Freesm). Авторизационные данные на сторонние серверы Helios не отправляет.
+            </p>
+          </section>
+
+          <section class="legal-section" id="telemetry">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s4.h2">4. Обезличенные отчёты об ошибках</h2>
+            </div>
+            <p data-i18n-html="priv.s4.p1">
+              Чтобы быстрее находить и чинить баги в запусках Minecraft и вылетах модов, в Helios встроена отправка обезличенных отчётов об ошибках (при вылете игры или кике с сервера) на endpoint Supabase Edge Function: <code>oitrufyaqysmojkvnmro.supabase.co/functions/v1/report</code>.
+            </p>
+            <div class="scrub-grid">
+              <div class="scrub-box">
+                <h4 data-i18n="priv.s4.b1.h4">Что может отправиться</h4>
+                <ul>
+                  <li data-i18n-html="priv.s4.b1.l1">Тип события и категория сбоя (например, <code>missing_mod</code>)</li>
+                  <li data-i18n="priv.s4.b1.l2">Код выхода процесса и версия Helios</li>
+                  <li data-i18n-html="priv.s4.b1.l3">ОС и архитектура (например, <code>windows-x86_64</code>)</li>
+                  <li data-i18n="priv.s4.b1.l4">Версия Minecraft, загрузчик и его версия</li>
+                  <li data-i18n="priv.s4.b1.l5">Краткая причина и список недостающих модов</li>
+                  <li data-i18n="priv.s4.b1.l6">Очищенный хвост лога (не более 16 КБ)</li>
+                </ul>
+              </div>
+              <div class="scrub-box scrub-box-safe">
+                <h4 data-i18n="priv.s4.b2.h4">Что автоматически вырезается до отправки</h4>
+                <ul>
+                  <li data-i18n-html="priv.s4.b2.l1">Ник игрока (включая <code>Setting user</code> и <code>GameProfile</code>)</li>
+                  <li data-i18n="priv.s4.b2.l2">Все UUID и пути с именем пользователя Windows / POSIX</li>
+                  <li data-i18n-html="priv.s4.b2.l3">JWT, Bearer/Basic-токены и API-ключи (<code>sk-</code>, <code>ghp_</code>, <code>AKIA</code>, <code>AIza</code> и др.)</li>
+                  <li data-i18n-html="priv.s4.b2.l4">Поля <code>password=</code>, <code>api_key=</code>, <code>access_token=</code>, <code>session_id=</code></li>
+                  <li data-i18n="priv.s4.b2.l5">Email-адреса и IPv4-адреса</li>
+                  <li data-i18n-html="priv.s4.b2.l6">Хостнеймы <code>*.aternos.me</code>, <code>*.aternos.host</code>, <code>*.exaroton.me</code></li>
+                </ul>
+              </div>
+            </div>
+            <div class="legal-callout legal-callout-ok">
+              <div class="legal-callout-title" data-i18n="priv.s4.call.t">Полный контроль в ваших руках</div>
+              <span data-i18n-html="priv.s4.call.p">В любой момент откройте <strong>Настройки → Отчёты об ошибках</strong>: там можно нажать <strong>«Что отправляется?»</strong>, чтобы увидеть реальный JSON-пример отчёта, или полностью отключить отправку одним переключателем. Также технически провайдер Supabase обрабатывает сам факт HTTPS-запроса (как любой веб-сервер).</span>
+            </div>
+          </section>
+
+          <section class="legal-section" id="discord">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s5.h2">5. Discord Rich Presence и импорт сборок</h2>
+            </div>
+            <p data-i18n-html="priv.s5.p1">
+              <strong>Discord Rich Presence</strong> работает исключительно локально через стандартный Windows Named Pipe (<code>\\.\pipe\discord-ipc-0..9</code>) с уже запущенным на вашем ПК клиентом Discord. В статус передаются только название сборки, версия Minecraft, загрузчик и время запуска (только если функция включена и указан Discord Application ID). На серверы Helios эти данные не отправляются.
+            </p>
+            <p data-i18n-html="priv.s5.p2">
+              <strong>Импорт из других лаунчеров</strong> (Prism Launcher, Freesm Launcher, Modrinth App, TLauncher, Legacy Launcher или выбранная вами папка) выполняется локально на вашем компьютере. При чтении <code>accounts.json</code> из Prism / Freesm считываются <strong>только офлайн-профили</strong> (ник и UUID) — токены Microsoft других лаунчеров игнорируются и не копируются.
+            </p>
+          </section>
+
+          <section class="legal-section" id="services">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s6.h2">6. Сторонние сервисы и API</h2>
+            </div>
+            <p data-i18n="priv.s6.p1">
+              Чтобы скачивать игру, моды, скины и обновления, Helios обращается напрямую с вашего компьютера к официальным сервисам. Каждый из них действует по собственной политике конфиденциальности:
+            </p>
+            <div class="legal-table-wrap">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="priv.s6.th1">Сервис</th>
+                    <th data-i18n="priv.s6.th2">Зачем обращается Helios</th>
+                    <th data-i18n="priv.s6.th3">Что передаётся</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Mojang / Microsoft</td>
+                    <td data-i18n="priv.s6.r1.c2">Вход в аккаунт, проверка лицензии, загрузка клиента, библиотек, ресурсов и Java</td>
+                    <td data-i18n="priv.s6.r1.c3">OAuth device-code, токены авторизации, HTTPS-запросы на файлы игры</td>
+                  </tr>
+                  <tr>
+                    <td>Fabric / Quilt / Forge / NeoForge / PaperMC</td>
+                    <td data-i18n="priv.s6.r2.c2">Метаданные и установщики загрузчиков, локальное ядро сервера</td>
+                    <td data-i18n="priv.s6.r2.c3">Обычные HTTPS-запросы без аккаунтных данных</td>
+                  </tr>
+                  <tr>
+                    <td>Modrinth</td>
+                    <td data-i18n="priv.s6.r3.c2">Поиск, версии и загрузка модов/модпаков, сверка SHA-1 при экспорте сборки</td>
+                    <td data-i18n-html="priv.s6.r3.c3">Поисковые запросы, версии MC/лоадера, SHA-1 хеши <code>.jar</code> файлов</td>
+                  </tr>
+                  <tr>
+                    <td>CurseForge</td>
+                    <td data-i18n-html="priv.s6.r4.c2">Дополнительный каталог модов и импорт <code>.zip</code> модпаков (при заданном ключе)</td>
+                    <td data-i18n-html="priv.s6.r4.c3">Ваш заголовок <code>x-api-key</code>, поисковые запросы и ID файлов</td>
+                  </tr>
+                  <tr>
+                    <td>Crafty / MineSkin / textures.minecraft.net</td>
+                    <td data-i18n="priv.s6.r5.c2">Каталог скинов и загрузка текстур для предпросмотра</td>
+                    <td data-i18n="priv.s6.r5.c3">Поисковый запрос или ник/текстура, которые вы открываете</td>
+                  </tr>
+                  <tr>
+                    <td>GitHub / GitHub Releases</td>
+                    <td data-i18n="priv.s6.r6.c2">Проверка новых версий Helios и скачивание установщика</td>
+                    <td data-i18n-html="priv.s6.r6.c3">Запрос к <code>Helios-Releases/releases/latest</code></td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="priv.s6.r7.c1">Supabase (отчёты)</td>
+                    <td data-i18n="priv.s6.r7.c2">Приём обезличенных отчётов об ошибках (если переключатель включён)</td>
+                    <td data-i18n="priv.s6.r7.c3">Очищенный JSON-отчёт (подробности в разделе 04)</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="priv.s6.r8.c1">Ваши серверы (exaroton, Pterodactyl, SFTP)</td>
+                    <td data-i18n="priv.s6.r8.c2">Только если вы сами добавили сервер и включили интеграцию</td>
+                    <td data-i18n="priv.s6.r8.c3">Запросы на указанный вами хост с вашими локально зашифрованными ключами</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p data-i18n="priv.s6.p2">
+              При использовании прямых ссылок (например, переход на CurseForge, Telegram, GitHub или Discord Developer Portal) открывается ваш браузер по правилам соответствующего сайта.
+            </p>
+          </section>
+
+          <section class="legal-section" id="website">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s7.h2">7. Сайт и cookies</h2>
+            </div>
+            <p data-i18n-html="priv.s7.p1">
+              Этот сайт <strong>не использует собственные cookies</strong>, рекламные пиксели, Google Analytics, Яндекс.Метрику или сбор форм. Все шрифты размещены локально вместе с сайтом.
+            </p>
+            <p data-i18n-html="priv.s7.p2">
+              Единственный автоматический внешний запрос браузера на главной странице — обращение к публичному API <code>api.github.com</code> для показа актуальной версии, размера файла и SHA-256 последнего релиза Helios. Как и любой хостинг, провайдер размещения сайта (Netlify) и GitHub могут вести стандартные технические журналы HTTP-соединений (IP-адрес, дата и время, User-Agent) для защиты от атак и стабильной работы.
+            </p>
+          </section>
+
+          <section class="legal-section" id="security">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s8.h2">8. Безопасность, возраст и удаление данных</h2>
+            </div>
+            <p data-i18n-html="priv.s8.p1">
+              Все скачиваемые файлы игры и модов проверяются по контрольным суммам (SHA-1 / SHA-512), установщики обновлений проверяются по SHA-256, а архивы модпаков и <code>.hpack</code> защищены лимитами на количество и размер файлов и проверкой путей (от path traversal).
+            </p>
+            <p data-i18n="priv.s8.p2">
+              Поскольку персональные данные не хранятся в облачных аккаунтах Helios, вы полностью контролируете удаление:
+            </p>
+            <ul class="legal-list">
+              <li data-i18n-html="priv.s8.l1">Чтобы удалить все локальные настройки, ключи, кэш и инстансы — удалите папку <code>%APPDATA%\Helios</code> (либо ваш каталог <code>HELIOS_HOME</code>).</li>
+              <li data-i18n="priv.s8.l2">Чтобы удалить только сохранённый API-ключ CurseForge — нажмите «Удалить» в карточке CurseForge API в Настройках.</li>
+              <li data-i18n="priv.s8.l3">Чтобы перестать отправлять отчёты об ошибках — выключите тумблер в разделе «Отчёты об ошибках».</li>
+            </ul>
+            <p data-i18n="priv.s8.p3">
+              Helios не предназначен для намеренного сбора личных данных детей и не требует регистрации собственного аккаунта. Если вы несовершеннолетний, используйте лаунчер и сторонние сервисы (Microsoft, Modrinth, CurseForge, Discord) с согласия родителей или законных представителей.
+            </p>
+          </section>
+
+          <section class="legal-section" id="changes">
+            <div class="legal-section-head">
+              <h2 data-i18n="priv.s9.h2">9. Изменения политики и контакты</h2>
+            </div>
+            <p data-i18n="priv.s9.p1">
+              При появлении новых функций или изменении способов обработки данных эта страница обновляется с новой датой в верхней части. История изменений проекта открыта на GitHub.
+            </p>
+            <p data-i18n="priv.s9.p2">
+              По любым вопросам, замечаниям по приватности или безопасности исходного кода пишите:
+            </p>
+            <ul class="legal-list">
+              <li data-i18n-html="priv.s9.l1">GitHub Issues: <a href="https://github.com/mikkya2123-ship-it/Helios/issues" target="_blank" rel="noopener noreferrer">github.com/mikkya2123-ship-it/Helios/issues</a></li>
+              <li data-i18n-html="priv.s9.l2">Официальный Telegram-канал: <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">t.me/helios_launcher</a></li>
+            </ul>
+            <div class="legal-callout legal-callout-warn">
+              <div class="legal-callout-title" data-i18n="priv.s9.call.t">Честное примечание</div>
+              <span data-i18n="priv.s9.call.p">Этот документ подготовлен под фактическое поведение открытого кода Helios и не является юридической консультацией. Если вы собираете форк или распространяете свою сборку Helios, вы несёте ответственность за собственные изменения и endpoints.</span>
+            </div>
+          </section>
+
+          <div class="legal-cross">
+            <a class="legal-cross-card" href="./terms.html">
+              <span class="legal-cross-k" data-i18n="priv.cross1.k">Следующий документ</span>
+              <span class="legal-cross-v" data-i18n-html="priv.cross1.v">Условия использования <span aria-hidden="true">→</span></span>
+              <span class="legal-cross-desc" data-i18n="priv.cross1.d">Лицензия GPL-3.0, правила по Minecraft и сторонним модам, отказ от гарантий.</span>
+            </a>
+            <a class="legal-cross-card" href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">
+              <span class="legal-cross-k" data-i18n="priv.cross2.k">Проверить лично</span>
+              <span class="legal-cross-v" data-i18n-html="priv.cross2.v">Исходный код на GitHub <span aria-hidden="true">↗</span></span>
+              <span class="legal-cross-desc" data-i18n="priv.cross2.d">Весь код телеметрии, шифрования DPAPI и авторизации открыт для аудита.</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">Helios</span>
+        <p class="footer-note" data-i18n="footer.note">Неофициальный лаунчер Minecraft: Java Edition. Не связан с Mojang Studios, Microsoft, Modrinth, CurseForge, Fabric, Quilt, Forge или NeoForge.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html" data-i18n="nav.home">Главная</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Конфиденциальность</a>
+        <a href="./terms.html" data-i18n="nav.terms">Условия использования</a>
+        <a href="https://github.com/mikkya2123-ship-it/Helios" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://t.me/helios_launcher" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./i18n.js" defer></script>
+  <script src="./legal.js" defer></script>
+</body>
+</html>

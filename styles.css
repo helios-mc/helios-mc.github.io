@@ -209,6 +209,67 @@ code {
   color: var(--text);
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 0 0 auto;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 500 12px / 1 var(--font-ui);
+  letter-spacing: 0.04em;
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 2px;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  color: rgba(244, 242, 236, 0.44);
+  cursor: pointer;
+  transition: color 0.16s ease;
+}
+
+.lang-flag {
+  width: 19px;
+  height: 15px;
+  flex: 0 0 auto;
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+  opacity: 0.58;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.lang-btn:hover {
+  color: rgba(244, 242, 236, 0.84);
+}
+
+.lang-btn:hover .lang-flag {
+  opacity: 0.88;
+}
+
+.lang-btn.is-active {
+  color: var(--text);
+}
+
+.lang-btn.is-active .lang-flag {
+  opacity: 1;
+}
+
+.lang-sep {
+  color: rgba(244, 242, 236, 0.22);
+  user-select: none;
+  pointer-events: none;
+}
+
 /* Buttons */
 
 .btn {
@@ -288,10 +349,11 @@ code {
   inset: 0;
   z-index: -2;
   pointer-events: none;
-  background: url('./assets/bg/hero-bg.jpg') center top / cover no-repeat;
-  opacity: 0.92;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+  background: url('./assets/bg/hero-mountains.jpg') center 42% / cover no-repeat;
+  opacity: 0.78;
+  filter: brightness(0.76) contrast(1.06);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 70%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 70%, transparent 100%);
 }
 
 .hero::after {
@@ -301,8 +363,13 @@ code {
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(8, 8, 10, 0.28) 0%, rgba(8, 8, 10, 0) 22%, rgba(8, 8, 10, 0) 64%, #08080a 100%),
-    radial-gradient(ellipse 64% 64% at 18% 52%, rgba(8, 8, 10, 0.42) 0%, rgba(8, 8, 10, 0) 72%);
+    linear-gradient(to bottom, rgba(8, 8, 10, 0.44) 0%, rgba(8, 8, 10, 0.14) 24%, rgba(8, 8, 10, 0.10) 58%, #08080a 100%),
+    radial-gradient(ellipse 66% 72% at 22% 54%, rgba(8, 8, 10, 0.62) 0%, rgba(8, 8, 10, 0.22) 52%, rgba(8, 8, 10, 0) 80%);
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-copy {
@@ -315,6 +382,7 @@ code {
   letter-spacing: -0.032em;
   color: var(--text);
   text-wrap: balance;
+  text-shadow: 0 2px 28px rgba(8, 8, 10, 0.55);
 }
 
 .hero-lead {
@@ -762,7 +830,8 @@ code {
 
 .footer-links {
   display: flex;
-  gap: 22px;
+  flex-wrap: wrap;
+  gap: 14px 22px;
   font-size: 13px;
   color: var(--muted);
 }
