@@ -241,7 +241,7 @@
     'terms.j.8': 'Updates',
     'terms.j.9': 'Contacts',
     'terms.s1.h2': '1. Accepting these terms',
-    'terms.s1.p1': 'By downloading, installing, or running <strong>Helios</strong>, or using this site, you agree to these Terms of Use and our <a href="./privacy.html">Privacy Policy</a>.',
+    'terms.s1.p1': 'By downloading, installing, or running <strong>Helios</strong>, or using this site, you agree to these Terms of Use and our <a href="./privacy">Privacy Policy</a>.',
     'terms.s1.p2': 'If you disagree with any part of these terms, do not install or use the app. Users under 18 should use Helios and third-party services with consent from a parent or legal guardian.',
     'terms.s2.h2': '2. License and project status',
     'terms.s2.p1': 'Helios source code is licensed under <strong>GNU General Public License v3.0 (GPL-3.0-only)</strong>. Full text is available in <a href="https://github.com/mikkya2123-ship-it/Helios/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE on GitHub</a>.',
