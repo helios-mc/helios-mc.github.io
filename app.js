@@ -1,13 +1,13 @@
 /* Perihel-Site (formerly Helios-Site) interactions: header scroll state, screenshot tabs, GitHub Releases sync, RU/EN captions */
 
-const RELEASES_API = 'https://api.github.com/repos/mikkya2123-ship-it/Helios-Releases/releases/latest';
+const RELEASES_API = 'https://api.github.com/repos/mikkya2123-ship-it/Perihel-Releases/releases/latest';
 const DEFAULT_RELEASE = {
-  version: '1.0.8',
-  tag: 'v1.0.8',
-  assetName: 'Perihel_1.0.8_x64-setup.exe',
-  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.8/Perihel_1.0.8_x64-setup.exe',
-  sizeBytes: 4514847,
-  sha256: 'cbc9c21878af4405550038485d3e8a3ebf7df4779c6b34a25ccef65a66af2313',
+  version: '1.0.9',
+  tag: 'v1.0.9',
+  assetName: 'Perihel_1.0.9_x64-setup.exe',
+  downloadUrl: 'https://github.com/mikkya2123-ship-it/Perihel-Releases/releases/download/v1.0.9/Perihel_1.0.9_x64-setup.exe',
+  sizeBytes: 4517269,
+  sha256: '879e51a33dd86897f6755a305a4336386f9866301f833409cd27aa7348f57885',
 };
 
 const SHOTS = {

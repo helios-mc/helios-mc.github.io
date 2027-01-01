@@ -18,4 +18,4 @@ python -m http.server 8080
 - **Cloudflare Pages / GitHub Pages / Netlify**: бесплатно — просто загрузите содержимое этой папки (без сборки).
 - **Свой VPS (Nginx / Caddy)**: скопируйте папку в `/var/www/perihel-site`.
 
-Сайт сам подтягивает последний релиз из `mikkya2123-ship-it/Helios-Releases` (версия, размер, ссылка на установщик и `SHA-256`).
+Сайт сам подтягивает последний релиз из `mikkya2123-ship-it/Perihel-Releases` (версия, размер, ссылка на установщик и `SHA-256`).
