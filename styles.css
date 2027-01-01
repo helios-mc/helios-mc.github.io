@@ -400,6 +400,25 @@ code {
   gap: 10px;
 }
 
+.hero-rename {
+  margin: 18px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.hero-rename a {
+  color: var(--soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(244, 242, 236, 0.28);
+  transition: color 0.16s ease, text-decoration-color 0.16s ease;
+}
+
+.hero-rename a:hover {
+  color: var(--text);
+  text-decoration-color: rgba(244, 242, 236, 0.65);
+}
+
 /* Sections */
 
 .section {
@@ -774,6 +793,38 @@ code {
 
 .copy-btn:hover {
   background: var(--fill-3);
+}
+
+/* Rename note */
+
+.rename-section {
+  padding-top: 12px;
+  padding-bottom: 44px;
+}
+
+.rename-note {
+  max-width: 68ch;
+  padding-top: 28px;
+  border-top: 1px solid rgba(244, 242, 236, 0.08);
+}
+
+.rename-note h2 {
+  margin: 0 0 12px;
+  font: 600 clamp(20px, 2vw, 24px) / 1.2 var(--font-brand);
+  letter-spacing: -0.02em;
+}
+
+.rename-note p {
+  margin: 0 0 10px;
+  color: var(--soft);
+  font-size: 14px;
+  line-height: 1.62;
+}
+
+.rename-note .rename-meta {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13.5px;
 }
 
 /* Footer */

@@ -1,19 +1,19 @@
-/* Helios-Site interactions: header scroll state, screenshot tabs, GitHub Releases sync, RU/EN captions */
+/* Perihel-Site (formerly Helios-Site) interactions: header scroll state, screenshot tabs, GitHub Releases sync, RU/EN captions */
 
 const RELEASES_API = 'https://api.github.com/repos/mikkya2123-ship-it/Helios-Releases/releases/latest';
 const DEFAULT_RELEASE = {
-  version: '1.0.6',
-  tag: 'v1.0.6',
-  assetName: 'Helios_1.0.6_x64-setup.exe',
-  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.6/Helios_1.0.6_x64-setup.exe',
-  sizeBytes: 3728862,
-  sha256: 'ed6d1b4df903e3eba289d032e94299d0b50124a756852472add88bc40c3038fc',
+  version: '1.0.8',
+  tag: 'v1.0.8',
+  assetName: 'Perihel_1.0.8_x64-setup.exe',
+  downloadUrl: 'https://github.com/mikkya2123-ship-it/Helios-Releases/releases/download/v1.0.8/Perihel_1.0.8_x64-setup.exe',
+  sizeBytes: 4514847,
+  sha256: 'cbc9c21878af4405550038485d3e8a3ebf7df4779c6b34a25ccef65a66af2313',
 };
 
 const SHOTS = {
   'launch-observatory': {
     src: './assets/screenshots/launch-observatory.png',
-    alt: { ru: 'Экран запуска Helios', en: 'Helios launch screen' },
+    alt: { ru: 'Экран запуска Perihel', en: 'Perihel launch screen' },
     caption: {
       ru: 'Экран запуска с боковым меню, активной сборкой и подборкой модов под её версию.',
       en: 'Launch screen with sidebar navigation, active instance, and mod picks matched to its version.',
@@ -21,7 +21,7 @@ const SHOTS = {
   },
   mods: {
     src: './assets/screenshots/mods.png',
-    alt: { ru: 'Каталог SolsticeMods в Helios', en: 'SolsticeMods catalog in Helios' },
+    alt: { ru: 'Каталог SolsticeMods в Perihel', en: 'SolsticeMods catalog in Perihel' },
     caption: {
       ru: 'Единый поиск по Modrinth и CurseForge (с ключом API из console.curseforge.com) под версию и загрузчик выбранной сборки. В установленных есть обновление всех модов и откаты.',
       en: 'Unified search across Modrinth and CurseForge (with an API key from console.curseforge.com) matched to your instance version and loader. Includes bulk updates and rollbacks.',
@@ -29,7 +29,7 @@ const SHOTS = {
   },
   'instances-worlds': {
     src: './assets/screenshots/instances-worlds.png',
-    alt: { ru: 'Вкладка Миры и копии в Инстансах Helios', en: 'Worlds & backups tab in Helios Instances' },
+    alt: { ru: 'Вкладка Миры и копии в Инстансах Perihel', en: 'Worlds & backups tab in Perihel Instances' },
     caption: {
       ru: 'Время в игре, список миров с копированием сида, запуск прямо в мир и резервные копии.',
       en: 'Playtime tracking, world list with click-to-copy seeds, direct world launch, and backups.',
@@ -37,7 +37,7 @@ const SHOTS = {
   },
   skins: {
     src: './assets/screenshots/skins.png',
-    alt: { ru: 'Каталог скинов Helios', en: 'Helios skin catalog' },
+    alt: { ru: 'Каталог скинов Perihel', en: 'Perihel skin catalog' },
     caption: {
       ru: 'Каталог Crafty и MineSkin, поиск по нику и тегам, импорт своего PNG.',
       en: 'Crafty and MineSkin catalog, search by nickname or tags, and custom PNG upload.',
@@ -56,7 +56,7 @@ const SHOTS = {
 const THEME_SHOTS = {
   observatory: {
     src: './assets/screenshots/launch-observatory.png',
-    alt: { ru: 'Стиль Обсерватория в Helios', en: 'Observatory theme in Helios' },
+    alt: { ru: 'Стиль Обсерватория в Perihel', en: 'Observatory theme in Perihel' },
     caption: {
       ru: '<strong>Обсерватория:</strong> тёмный фон, Golos Text и Geist, скруглённые панели и живой WebGL-шейдер чёрной дыры (в настройках можно вернуть ANSI-арт).',
       en: '<strong>Observatory:</strong> dark canvas, Golos Text and Geist, rounded panels, and a live black hole WebGL shader (can switch back to ANSI art in Settings).',
@@ -64,7 +64,7 @@ const THEME_SHOTS = {
   },
   minecraft: {
     src: './assets/screenshots/launch-minecraft.png',
-    alt: { ru: 'Стиль Minecraft в Helios', en: 'Minecraft theme in Helios' },
+    alt: { ru: 'Стиль Minecraft в Perihel', en: 'Minecraft theme in Perihel' },
     caption: {
       ru: '<strong>Minecraft:</strong> квадратные рамки, текстуры земли и камня, шрифт Monocraft и вращающийся 3D-остров с водопадом и светлячками (в 1.0.5, можно выключить).',
       en: '<strong>Minecraft:</strong> sharp borders, dirt and stone textures, Monocraft font, and a rotating 3D island with waterfall and fireflies (toggleable in Settings).',
@@ -72,7 +72,7 @@ const THEME_SHOTS = {
   },
   newyear: {
     src: './assets/screenshots/launch-newyear.png',
-    alt: { ru: 'Стиль Новый год в Helios', en: 'New Year theme in Helios' },
+    alt: { ru: 'Стиль Новый год в Perihel', en: 'New Year theme in Perihel' },
     caption: {
       ru: '<strong>Новый год:</strong> зимний фон, гирлянда под шапкой и WebGL-шейдер северного сияния (в 1.0.5, в настройках можно вернуть ANSI-ёлку).',
       en: '<strong>New Year:</strong> winter backdrop, fairy lights under the titlebar, and a northern lights WebGL shader (can switch back to the ANSI tree in Settings).',
